@@ -1,0 +1,47 @@
+{
+  "name": "vision-theme",
+  "displayName": "Vision Theme",
+  "description": "Themes for VS Code designed for visual comfort.",
+  "version": "0.1.0",
+  "author": "Piyush Sarkar",
+  "publisher": "piyushsarkar",
+  "engines": {
+    "vscode": "^1.146.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/piyushsarkar/vscode-vision-theme.git"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "contributes": {
+    "themes": [
+      {
+        "label": "Vision Obsidian",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vision-obsidian-color-theme.json"
+      },
+      {
+        "label": "Vision Slate",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vision-slate-color-theme.json"
+      }
+    ]
+  },
+  "scripts": {
+    "package": "mkdir -p dist && vsce package --no-dependencies --allow-missing-repository --out dist",
+    "screenshots": "bun scripts/capture-screenshots.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/pngjs": "^6.0.5",
+    "@vscode/vsce": "latest",
+    "pixelmatch": "^8.0.0",
+    "playwright": "^1.65.1",
+    "pngjs": "^7.0.0",
+    "typescript": "latest"
+  }
+}
